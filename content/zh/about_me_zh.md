@@ -18,7 +18,7 @@ Ramsay 是位软件工程师，以写程序为业, 曾经就职于蚂蚁金服�
 写过 C++, Java, Rust, Kotlin, Scala, Python, Javascript/Typescript这几种语言的生产代码，目前在[AWS S3](https://aws.amazon.com/s3/) 写Rust和Java养活自己，偶尔用[EmacsLisp](https://github.com/ramsayleung/emacs.d) 为自己的工作流写小工具，喜欢用 Python 做自动化，使用 Ruby on Rails 写 Web <br/>
 
 在职业生涯，作为核心开发深度参与开发&设计的产品:
-- [微信支付委托代扣](https://pay.weixin.qq.com/doc/v3/merchant/4012161105)
+- 微信支付[委托代扣](https://pay.weixin.qq.com/doc/v3/merchant/4012161105)
 - Founding Engineer @ [AWS S3 Metadata](https://docs.aws.amazon.com/AmazonS3/latest/userguide/UsingMetadata.html) 
 
 ## <span class="section-num">0x2</span> 写作 {#写作}
